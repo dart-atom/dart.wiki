@@ -1,3 +1,5 @@
+First up, please join our [dart-atom-dev mailing list][list].
+
 To work on `dartlang` plugin:
 
 - install [Atom](https://atom.io/)
@@ -20,3 +22,5 @@ or:
 
 - run `grind build`
 - from atom, hit `ctrl-option-command-l`; this will re-start atom
+
+[list]: https://groups.google.com/forum/#!forum/dart-atom-dev
