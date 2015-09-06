@@ -4,7 +4,7 @@ Contributions welcome! You can help out by testing and filing issues, helping wi
 
 ## Docs
 
-Our docs are in the main readme.md file. We try and keep that file short and sweet.
+Some of our docs are in the main readme.md file. We try and keep that file short and sweet.
 
 Most of our docs are in the `gh-pages` branch on the repo. We author the docs in markdown, and github's gh-pages system automatically converts it the html (we're using the 'SinglePaged' jekyll template). Changes push to the `gh-pages` branch go live automatically.
 
