@@ -32,4 +32,15 @@ or:
 - run `grind build`
 - from atom, hit `ctrl-option-command-l`; this will re-start atom
 
+## Publishing a new release
+
+- `git pull` the latest
+- rev the changelog version from 'unreleased' to the next version
+- rev the pubspec version to the same
+- commit, push to master
+- verify that the package.json version is one minor patch older; apm will rev the last number - we want that to match the changelog and pubspec versions
+- from the CLI: `apm publish patch`
+
+We plan to migrate to a release workflow that involves publishing from a `prod` branch. This will allow us to cherry-pick fixes into a production release without pushing out all the changes in `master`. We'll need to verify that that workflow would work well with `apm`.
+
 [list]: https://groups.google.com/forum/#!forum/dart-atom-dev
