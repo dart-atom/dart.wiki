@@ -40,6 +40,8 @@ or:
 - commit, push to master
 - verify that the package.json version is one minor patch older; apm will rev the last number - we want that to match the changelog and pubspec versions
 - from the CLI: `apm publish patch`
+- Tweet announcement via @dartpluginatom
+- Email internal teams using plugin
 
 We plan to migrate to a release workflow that involves publishing from a `prod` branch. This will allow us to cherry-pick fixes into a production release without pushing out all the changes in `master`. We'll need to verify that that workflow would work well with `apm`.
 
