@@ -6,7 +6,7 @@ Contributions welcome! You can help out by testing and filing issues, helping wi
 
 Some of our docs are in the main readme.md file. We try and keep that file short and sweet.
 
-Most of our docs are in the `gh-pages` branch on the repo. We author the docs in markdown, and github's gh-pages system automatically converts it the html (we're using the 'SinglePaged' jekyll template). Changes pushed to the `gh-pages` branch go live automatically.
+Most of our docs are in the `gh-pages` branch on the repo. We author the docs in markdown, and github's gh-pages system automatically converts it the html (we're using the 'SinglePaged' jekyll template). Changes pushed to the `gh-pages` branch go live automatically. When working on the docs, run `jekyll serve -w --force_polling` to see a preview version of the rendered docs.
 
 ## Developing the plugin
 To work on `dartlang` plugin:
